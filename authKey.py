@@ -1,0 +1,1 @@
+SECRET_KEY="b22e641cc5a60c5dafd3b0c39d0fc220dc284d5b"
